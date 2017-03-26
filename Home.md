@@ -1,6 +1,8 @@
 # PSYCHO_SYNTH
 psycho_synth is an Arduino DIY open-source synthesizer. Also known as the Norman Bates synth: a musical instrument with plenty of personalities.
 
+![psycho](https://raw.githubusercontent.com/wiki/domeav/psycho_synth/images/psycho.jpg)
+
 psycho_synth is by no way related to [psychosynth](https://psychosynth.com), though we like their name very much (we do).
 
 ## CONCEPT
@@ -15,5 +17,7 @@ psycho_synth is deliberately limited, low-tech as can be. It is gritty, noisy, b
 
 ## TECH HOWTO
 TODO
+
+![breadboard](https://raw.githubusercontent.com/wiki/domeav/psycho_synth/images/breadboard.jpg)
 
 
