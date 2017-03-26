@@ -19,5 +19,7 @@ psycho_synth is deliberately limited, low-tech as can be. It is gritty, noisy, b
 TODO
 
 ![breadboard](https://raw.githubusercontent.com/wiki/domeav/psycho_synth/images/breadboard.jpg)
+![top](https://raw.githubusercontent.com/wiki/domeav/psycho_synth/images/top.jpg)
+![side](https://raw.githubusercontent.com/wiki/domeav/psycho_synth/images/side.jpg)
 
 
